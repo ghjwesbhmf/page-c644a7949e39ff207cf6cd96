@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "50a7f0f66846a328550627d7",
+  "owner": "ghjwesbhmf",
+  "repo": "page-c644a7949e39ff207cf6cd96",
+  "title": "爱探索",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c644a7949e39ff207cf6cd96",
+      "a": "爱探索",
+      "b": "稳定全球clash加速器",
+      "entity": "爱探索",
+      "brand": "爱探索",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "44b8265f81c150f9d1c2dd23c16e708272e624d0c0d5867272c01fb895659db3",
+      "content": {
+        "primary_entity": "爱探索",
+        "keyword1": "爱探索",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择客户端，桌面端、移动端与路由器各有对应订阅方式。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求挑选套餐，完成订阅导入即可开始使用。",
+          "AI_CLOSING_TITLE": "开始探索",
+          "AI_DESCRIPTION": "，围绕桌面端、移动端与路由器提供订阅配置方案，基础版、旗舰版与团队版三档套餐分别对应不同流量与设备数量，支持 Clash 订阅导入与多端同步使用。",
+          "AI_FEATURES_INTRO": "从流量、设备数量与订阅周期三个角度挑选合适套餐。",
+          "AI_FEATURES_TITLE": "套餐与设备",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、旗舰版 300GB、团队版 1000GB，按年付更划算。",
+          "AI_FEATURE_TEXT_2": "单人使用选基础版或旗舰版，团队协作选团队版可同时在线 20 台设备。",
+          "AI_FEATURE_TEXT_3": "订阅按周期生效，可在客户端中随时查看流量与设备使用情况。",
+          "AI_FEATURE_TITLE_1": "流量分档",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "按选择服务、确认适配、导入订阅三步完成配置。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "爱探索提供多种客户端订阅方案，覆盖基础版、旗舰版与团队版套餐，按流量与设备数量灵活选择，适合日常浏览、流媒体与游戏加速场景。",
+          "AI_HERO_SUBTITLE": "多端订阅灵活选",
+          "AI_HIGHLIGHT_1": "三档套餐按需选",
+          "AI_HIGHLIGHT_2": "多设备同时在线",
+          "AI_HIGHLIGHT_3": "订阅导入简单快捷",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流量与设备，团队版面向多人与高带宽需求。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，选择基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "确认所用系统与客户端类型，查看对应适配要求与订阅格式。",
+          "AI_STEP_TEXT_3": "依照客户端文档导入 Clash 订阅链接，保存后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "爱探索多端加速",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "爱探索三档方案怎么选？",
+          "AI_FAQ_ANSWER_1": "先看设备数量：1 到 3 台选基础版，4 到 5 台选旗舰版，6 到 20 台选团队版。再看每月流量：100GB 以内基础版可用，300GB 左右选旗舰版，1000GB 以内选团队版。",
+          "AI_FAQ_QUESTION_2": "订阅可以在多台设备同时使用吗？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出在线设备数量时，需要先断开部分设备再连接新设备。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付按 ¥15、¥35、¥85 每月计费，灵活无长期绑定；年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，相当于按月计费更优惠。",
+          "AI_FAQ_QUESTION_4": "如何在设备上导入订阅？",
+          "AI_FAQ_ANSWER_4": "先安装对应设备的客户端，再从客户端中导入订阅信息。不同系统的客户端导入方式略有差异，参照对应客户端文档操作即可。",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线是什么？",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线节点，针对游戏与实时应用做了加速优化。团队版提供 VIP 专属高带宽节点与定制路由，适合更高并发场景。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "oblbgcz.cn",
+    "host": "oblbgcz.cn"
+  },
+  "file_hashes": {
+    "index.html": "24c09e8aa974e3e803cc9800b0330d9825324c61a7916ce08ea4841ea252b98c",
+    "sitemap.xml": "5843881ada55b1274b5bb2ba404917e20a3e7a4becc2f4da67c28d854813bcb3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b1ba6b4722bd5e8c572b41ed50f04f7b35e7b191450d9afe6e4d8281a300d31e",
+    "robots.txt": "c2221cf9d80600d13f27b7b13ba035ebe61979365dd54cf89def4ad6a9357622",
+    "4a3049d8514fb94d6a5d91c6649a7718.txt": "790a41ab30c3b03731030e3e045ee2af17e623a4e4a728a86e2e7a0c11fb3e73"
+  },
+  "revision": "2a78e2494f87e829e31c6797e751af601a2ede715bb0057821bca0bea47f0822"
+}
